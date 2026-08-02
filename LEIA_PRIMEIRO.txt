@@ -1,0 +1,5 @@
+Robô SEI NIAR v14
+
+Atualize os arquivos no GitHub do robô e faça deploy no Render.
+Rode o SQL schema_robo_v14_lotes.sql no Supabase.
+Esta versão faz varredura em lotes e retoma automaticamente sem reler processos já verificados na mesma execução.
